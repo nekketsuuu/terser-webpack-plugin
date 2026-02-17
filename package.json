@@ -63,7 +63,7 @@
     "jest-worker": "^27.4.5",
     "schema-utils": "^4.3.0",
     "serialize-javascript": "^6.0.2",
-    "terser": "^5.31.1"
+    "terser": "^5.46.0"
   },
   "devDependencies": {
     "@babel/cli": "^7.24.7",
